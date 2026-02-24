@@ -1,0 +1,26 @@
+{
+  "name": "bitcoin-deep-learning",
+  "version": "1.0.0",
+  "description": "Bitcoin Price Prediction with Deep Learning",
+  "scripts": {
+    "backend": "cd backend && python main.py",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "both": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "install:all": "npm install && cd frontend && npm install",
+    "build": "cd frontend && npm run build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
